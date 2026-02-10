@@ -1,0 +1,103 @@
+/* Encabezado fijo arriba */
+.encabezadoadmi {
+  background-color: #0b3d2e;
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+}
+.encabezadoadmi h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+.encabezadoadmi h2 {
+  margin: 5px 0 0;
+  font-size: x-large;
+  font-weight: normal;
+  color: #cce3dc;
+}
+
+/* Menu lateral fijo */
+.menu-lateral {
+  position: fixed;
+  top: 90px; /* altura del encabezado */
+  left: 0;
+  width: 220px;
+  height: calc(100% - 90px);
+  background-color: #0b3d2e;
+  color: white;
+  padding: 20px 10px;
+  box-shadow: 2px 0 15px rgba(0,0,0,0.4);
+  overflow-y: auto;
+}
+.menu-lateral h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  
+}
+.menu-lateral a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding: 10px 25px;
+  text-align: center;
+  font-size: medium;
+  margin: 10px 0;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+.menu-lateral a:hover {
+  background-color: #064d3a;
+}
+
+/* Contenido desplazado para no tapar menu ni encabezado */
+.contenido {
+  margin-left: 240px;
+  padding: 20px 40px;
+  margin-top: 110px; /* espacio para encabezado */
+  font-family: Arial, sans-serif;
+}
+
+/* Estilos tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid black;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+table, th, td {
+  border: 1px solid black;
+  padding: 8px 10px;
+  text-align: center;
+}
+th {
+  background-color: #0b3d2e;
+  color: white;
+  font-weight: bold;
+}
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Inputs para mayúsculas */
+input[type="text"] {
+  text-transform: uppercase;
+  width: 90%;
+  padding: 5px;
+  margin: 3px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+}
